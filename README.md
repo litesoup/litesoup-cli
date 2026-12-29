@@ -40,4 +40,4 @@ Run `litesoup help <group>` for subcommands.
 
 ## License
 
-[MIT](https://github.com/litesoup/litesoup/blob/main/LICENSE)
+[Apache 2.0](LICENSE)
